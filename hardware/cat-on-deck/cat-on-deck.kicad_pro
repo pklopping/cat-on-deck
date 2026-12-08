@@ -245,8 +245,12 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_footprint_libs": [
+      "cots"
+    ],
+    "pinned_symbol_libs": [
+      "cots"
+    ]
   },
   "meta": {
     "filename": "cat-on-deck.kicad_pro",
