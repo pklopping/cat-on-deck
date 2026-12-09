@@ -1140,8 +1140,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 0 0 0)
+		(property "Footprint" "cots:1861988"
+			(at 0 -18.796 0)
 			(effects
 				(font
 					(size 1.27 1.27)
