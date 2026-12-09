@@ -42,3 +42,5 @@ fp-info-cache
 # Local project settings
 *.kicad_prl
 
+hardware/datasheets/*
+hardware/cat-on-deck/3DxService.log
